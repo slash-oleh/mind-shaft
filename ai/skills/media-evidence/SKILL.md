@@ -14,7 +14,7 @@ description: Load before taking screenshots or screen recordings as evidence for
 - **Look before handing over**: view frames from the segment where before and after actually differ. "Before" must show the problem, "after" the fix.
 - **Leave no trace**: delete the temporary spec and its test output, and keep source files unchanged.
 - **Attaching is the user's step**: PR media and ticket attachments (GitHub, Jira) upload only through the web UI, so say so up front. Hand over absolute paths, what each file shows, and where to drop it. Offer to insert the links once the user pastes them back.
-- **Leave placeholders**: in the PR or ticket text, put an explicit placeholder at each spot where media must be inserted manually (e.g. `[TODO: insert after.png - fixed dropdown]`). Keep it visible when rendered, so nothing is missed or misplaced.
+- **Leave placeholders**: in the PR or ticket text, mark each spot where media must be inserted manually. Put the media title on its own line, then the placeholder to replace on the next line (e.g. a line `After: fixed dropdown`, then a line `[TODO: insert after.png]`). Separate them with a blank line, so they stay on separate lines when rendered. Keep the placeholder visible when rendered, so nothing is missed or misplaced.
 
 ## Adjacent domains
 
